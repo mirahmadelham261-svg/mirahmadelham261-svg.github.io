@@ -1,0 +1,18 @@
+{
+  "name": "Elham AI Luxury Personal Workspace",
+  "short_name": "Elham AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080a10",
+  "theme_color": "#080a10",
+  "description": "Mir Ahmad Elham portfolio and local-first personal assistant",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

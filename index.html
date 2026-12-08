@@ -1,137 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mir Ahmad Elham | Digital Profile</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a10"><meta name="description" content="Mir Ahmad Elham — luxury digital portfolio and Elham AI personal workspace.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<title>Mir Ahmad Elham | Elham AI</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#050507;color:#f5f0e5;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:-40%;z-index:-2;background:
-radial-gradient(circle at 20% 20%,rgba(225,183,73,.16),transparent 23%),
-radial-gradient(circle at 80% 80%,rgba(80,55,180,.14),transparent 25%);
-animation:bg 14s ease-in-out infinite alternate}
-@keyframes bg{to{transform:rotate(8deg) scale(1.12)}}
-nav{position:sticky;top:0;z-index:20;text-align:center;padding:14px;background:rgba(5,5,7,.78);backdrop-filter:blur(15px);border-bottom:1px solid #6d5424}
-nav a{display:inline-block;margin:4px;padding:9px 13px;border-radius:20px;color:#bdb7ac;text-decoration:none;font-size:12px;transition:.3s}
-nav a:hover{background:#d8b45b;color:#080706;transform:translateY(-2px)}
-.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:45px 20px}
-.photo{width:175px;height:175px;border-radius:50%;object-fit:cover;border:3px solid #dcb95f;padding:5px;box-shadow:0 0 35px rgba(220,185,95,.35);animation:float 4s ease-in-out infinite,glow 2s alternate infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-@keyframes glow{to{box-shadow:0 0 65px rgba(220,185,95,.58)}}
-.kicker{margin-top:24px;color:#e1c46f;font-size:10px;letter-spacing:4px}
-h1{font:clamp(42px,8vw,78px) Georgia,serif;margin:12px 0;background:linear-gradient(90deg,#fff,#e3c36e,#fff,#a77a2c);background-size:300%;-webkit-background-clip:text;color:transparent;animation:gold 5s linear infinite}
-@keyframes gold{to{background-position:300%}}
-.subtitle{max-width:650px;color:#aaa59b;line-height:1.8;font-size:14px}
-.welcome{margin:20px 0 8px;color:#e3c36e;font-size:12px;letter-spacing:1px}
-.btn{display:inline-block;margin:18px 5px;padding:12px 20px;border-radius:9px;text-decoration:none;font-size:11px;font-weight:bold;transition:.3s}
-.goldbtn{background:linear-gradient(135deg,#f1d888,#a87929);color:#080706}
-.darkbtn{border:1px solid #55472b;color:#eee;background:#111116}
-.btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(220,185,95,.18)}
-section{max-width:1050px;margin:auto;padding:70px 20px}
-.label{font-size:9px;letter-spacing:3px;color:#dcb95f}
-h2{font:34px Georgia,serif;margin:8px 0 24px}
-.gold{color:#e0bf65}
-.box,.card{background:rgba(255,255,255,.045);border:1px solid rgba(220,185,95,.2);border-radius:18px;padding:25px;backdrop-filter:blur(12px);transition:.35s}
-.box:hover,.card:hover{transform:translateY(-6px);border-color:#caa64f;box-shadow:0 20px 60px rgba(0,0,0,.3)}
-.box p,.card p{color:#aaa59d;font-size:13px;line-height:1.8}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
-.card h3{font:20px Georgia,serif;margin:10px 0}
-.icon{font-size:28px}
-.tags{margin-top:13px}
-.tag{display:inline-block;color:#dfc16a;border:1px solid #5d4822;border-radius:20px;padding:5px 9px;font-size:9px;margin:3px}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.skill{text-align:center}
-.bar{height:5px;background:#25231f;border-radius:20px;margin-top:12px;overflow:hidden}
-.fill{height:100%;width:0;background:linear-gradient(90deg,#9d7025,#f3d67f);transition:1.4s}
-.contact{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.contact a{text-decoration:none;color:#eee}
-footer{text-align:center;padding:35px;color:#6f6b64;border-top:1px solid #28241e;font-size:10px}
-.reveal{opacity:0;transform:translateY(25px);transition:1s}
-.reveal.show{opacity:1;transform:none}
-@media(max-width:700px){.grid,.skills,.contact{grid-template-columns:1fr}.photo{width:145px;height:145px}}
-</style>
-</head>
+:root{--bg:#080a10;--bg2:#0c1019;--panel:rgba(20,25,37,.82);--panel2:#171e2b;--line:rgba(221,184,99,.22);--gold:#dfbd70;--gold2:#f6dfa0;--accent:#dfbd70;--accent-rgb:223,189,112;--text:#f4f2ed;--muted:#9ca6b6;--good:#73d6a0;--bad:#ef9393;--shadow:0 22px 70px rgba(0,0,0,.38);--radius:21px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-30%;z-index:-3;pointer-events:none;background:radial-gradient(ellipse at 15% 12%,rgba(var(--accent-rgb),.15),transparent 28%),radial-gradient(ellipse at 82% 70%,rgba(63,92,155,.14),transparent 31%),radial-gradient(ellipse at 55% 40%,rgba(86,53,130,.08),transparent 35%);animation:ambient 22s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+@keyframes ambient{to{transform:translate3d(2%,1%,0) rotate(4deg) scale(1.08)}}@keyframes float{50%{transform:translateY(-8px)}}@keyframes shimmer{to{background-position:220% center}}@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(var(--accent-rgb),0)}}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:rgba(9,12,19,.84);backdrop-filter:blur(22px);border-right:1px solid var(--line);padding:22px 15px;display:flex;flex-direction:column;z-index:20}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 23px;border-bottom:1px solid var(--line)}.brandmark{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;color:#17120a;font:900 24px Georgia;background:linear-gradient(145deg,#fff0b8,#d6a94f 62%,#8f6324);box-shadow:0 0 30px rgba(var(--accent-rgb),.27)}.brandname{font:700 15px Georgia,serif;letter-spacing:2.5px}.brandname small{display:block;color:var(--muted);font:10px system-ui;letter-spacing:2px;margin-top:3px}
+.navlabel{font-size:9px;letter-spacing:2px;color:#707b8d;padding:21px 12px 8px}.nav{display:grid;gap:5px}.nav button{border:1px solid transparent;background:transparent;color:var(--muted);text-align:left;padding:11px 12px;border-radius:12px;display:flex;align-items:center;gap:12px;transition:.25s;font-size:13px}.nav button .ico{width:20px;text-align:center;font-size:17px}.nav button:hover{color:var(--text);background:#ffffff09;border-color:#ffffff12;transform:translateX(2px)}.nav button.active{color:var(--gold2);background:linear-gradient(100deg,rgba(var(--accent-rgb),.17),rgba(var(--accent-rgb),.035));border-color:rgba(var(--accent-rgb),.28);box-shadow:inset 3px 0 var(--accent)}
+.sidebottom{margin-top:auto;border-top:1px solid var(--line);padding:15px 8px 2px}.localtag{font-size:10px;color:var(--good);letter-spacing:1px}.sidebottom p{font-size:10px;color:var(--muted);margin:7px 0 0}
+.main{min-width:0;width:100%;max-width:1600px;margin:0 auto;padding:25px clamp(15px,3vw,42px) 55px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:25px}.overline{font-size:9px;letter-spacing:2.5px;color:var(--accent);text-transform:uppercase}.pagetitle{font:clamp(25px,3vw,34px) Georgia,serif;margin:3px 0 0;letter-spacing:-.6px}.topactions{display:flex;align-items:center;gap:8px}.status{border:1px solid #28553e;color:#83d7a5;background:#10251b;padding:7px 10px;border-radius:99px;font-size:10px;white-space:nowrap}
+.btn{border:1px solid var(--line);background:linear-gradient(145deg,#1a2230,#121824);color:var(--text);border-radius:12px;padding:10px 14px;transition:.23s;font-size:12px}.btn:hover{transform:translateY(-2px);border-color:rgba(var(--accent-rgb),.65);box-shadow:0 8px 25px rgba(var(--accent-rgb),.1)}.btn.primary{background:linear-gradient(120deg,var(--gold2),var(--accent),#a87932);background-size:180%;color:#17130b;border:0;font-weight:800;box-shadow:0 8px 24px rgba(var(--accent-rgb),.2)}.btn.primary:hover{background-position:100%}.btn.ghost{background:transparent}.btn.danger{color:var(--bad);border-color:#643d45}.btn.mini{padding:6px 9px;font-size:10px}.iconbtn{width:39px;height:39px;border-radius:12px;border:1px solid var(--line);background:#ffffff08;color:var(--text);font-size:16px}
+.page{display:none;animation:rise .42s ease both}.page.active{display:block}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:15px}.col12{grid-column:span 12}.col8{grid-column:span 8}.col7{grid-column:span 7}.col6{grid-column:span 6}.col5{grid-column:span 5}.col4{grid-column:span 4}
+.panel{min-width:0;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(24,30,43,.9),rgba(13,18,28,.9));backdrop-filter:blur(18px);box-shadow:var(--shadow);padding:19px;position:relative;overflow:hidden}.panel:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.035),transparent 35%)}.panel>*{position:relative}.panel h2{font:21px Georgia,serif;margin:0 0 7px}.panel h3{font:17px Georgia,serif;margin:0 0 6px}.muted{color:var(--muted)}.tiny{font-size:11px;color:var(--muted)}.gold{color:var(--gold2)}.eyebrow{font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase}.hero{padding:clamp(22px,4vw,42px);min-height:270px;background:linear-gradient(110deg,rgba(9,12,20,.94),rgba(15,19,28,.83)),url('assets/profile-banner.jpg') center 39%/cover;border-color:rgba(var(--accent-rgb),.42)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,13,.9),rgba(6,8,13,.56) 60%,rgba(6,8,13,.15));pointer-events:none}.hero>*{z-index:1}.hero h2{font:clamp(27px,4vw,44px) Georgia,serif;max-width:700px;line-height:1.14;margin:12px 0}.hero p{max-width:660px;color:#c3c8d1;font-size:13px}.hero .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid rgba(var(--accent-rgb),.38);border-radius:99px;color:var(--gold2);font-size:10px;background:rgba(var(--accent-rgb),.08)}
+.metric{padding:18px}.metric .n{font:34px Georgia,serif;color:var(--gold2);margin-top:9px}.metric .caption{font-size:10px;color:var(--muted)}.metric .micon{font-size:19px;color:var(--accent)}
+.quickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quick{padding:14px;border:1px solid var(--line);border-radius:14px;background:#ffffff06;text-align:left;color:var(--text);transition:.25s}.quick:hover{border-color:var(--accent);transform:translateY(-3px)}.quick b{display:block;font-size:21px;margin-bottom:8px}.quick span{font-size:11px;color:var(--muted)}
+.chatpanel{display:flex;flex-direction:column;min-height:570px}.chathead{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:13px}.chatlog{display:flex;flex-direction:column;gap:12px;overflow:auto;min-height:350px;max-height:58vh;padding:17px 2px}.bubble{max-width:min(88%,740px);padding:12px 15px;border:1px solid #303b4b;background:#1a2230;border-radius:16px 16px 16px 5px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.bubble.user{align-self:flex-end;background:rgba(var(--accent-rgb),.13);border-color:rgba(var(--accent-rgb),.35);border-radius:16px 16px 5px 16px}.bubble.assistant{align-self:flex-start}.composer{display:flex;gap:8px;align-items:flex-end;padding:9px;border:1px solid #3a4657;background:#0c111a;border-radius:15px}.composer textarea{flex:1;min-width:0;resize:vertical;min-height:42px;max-height:130px;border:0;outline:0;background:transparent;color:var(--text);padding:9px}.field{width:100%;background:#0b111a;border:1px solid var(--line);border-radius:11px;padding:11px 12px;color:var(--text);outline:0}.field:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.09)}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.taskrow{display:flex;align-items:center;gap:10px;padding:12px 2px;border-bottom:1px solid #ffffff12}.taskrow span{flex:1;overflow-wrap:anywhere}.taskrow.done span{text-decoration:line-through;color:var(--muted)}.noteitem{border:1px solid var(--line);border-radius:14px;background:#ffffff05;padding:14px;margin-top:10px}.noteitem p{white-space:pre-wrap;font-size:12px;color:#b9c2cf;margin:7px 0}.profilewrap{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:center}.profilepic{width:165px;height:165px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);padding:5px;box-shadow:0 0 45px rgba(var(--accent-rgb),.3);animation:float 5s ease-in-out infinite}.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.skill{border:1px solid var(--line);border-radius:14px;padding:14px;background:#ffffff05}.skill .track{height:5px;background:#ffffff15;border-radius:9px;margin-top:12px;overflow:hidden}.skill .fill{height:100%;width:var(--w);background:linear-gradient(90deg,var(--accent),var(--gold2));border-radius:9px}.projectgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.project{padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#1a2130,#111722)}.project .emoji{font-size:25px}.project p{font-size:12px;color:var(--muted);margin-top:8px}.filedrop{padding:25px;text-align:center;border:1px dashed rgba(var(--accent-rgb),.45);border-radius:15px;background:rgba(var(--accent-rgb),.035)}
+.themegrid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.themechoice{border:1px solid var(--line);background:#ffffff07;border-radius:12px;padding:10px;color:var(--text);font-size:10px}.swatch{display:block;width:100%;height:19px;border-radius:7px;margin-bottom:7px}.setting{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #ffffff12}.switch{accent-color:var(--accent);width:18px;height:18px}
+.mobilebar{display:none}.toast{position:fixed;z-index:80;bottom:25px;left:50%;transform:translateX(-50%);padding:11px 17px;background:#17261e;border:1px solid #3b7550;color:#d5f5df;border-radius:12px;font-size:12px;display:none;box-shadow:var(--shadow);max-width:90vw}.reveal{animation:rise .5s ease both}
+@media(max-width:980px){.app{grid-template-columns:220px minmax(0,1fr)}.col8,.col7{grid-column:span 12}.col4{grid-column:span 6}}
+@media(max-width:720px){.app{display:block}.sidebar{display:none}.main{padding:17px 13px 95px}.topbar{margin-bottom:17px}.status{display:none}.col6,.col5,.col4{grid-column:span 12}.quickgrid{grid-template-columns:1fr 1fr}.profilewrap{grid-template-columns:1fr;text-align:center}.profilepic{margin:auto;width:138px;height:138px}.skillgrid{grid-template-columns:repeat(2,1fr)}.projectgrid{grid-template-columns:1fr}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:40;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));background:rgba(8,11,17,.94);backdrop-filter:blur(18px);border-top:1px solid var(--line)}.mobilebar button{background:none;border:0;color:var(--muted);font-size:9px;display:grid;justify-items:center;gap:2px;min-width:0}.mobilebar button b{font-size:17px}.mobilebar button.active{color:var(--gold2)}.hero{min-height:300px}.themegrid{grid-template-columns:repeat(3,1fr)}.chatpanel{min-height:520px}.chatlog{min-height:300px;max-height:52vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head>
 <body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="brandmark">E</div><div class="brandname">ELHAM AI<small>ELITE PERSONAL SPACE</small></div></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav" id="sideNav">
+  <button class="active" data-page="home"><span class="ico">⌂</span>Overview</button>
+  <button data-page="assistant"><span class="ico">✧</span>AI Assistant</button>
+  <button data-page="profile"><span class="ico">◉</span>My Profile</button>
+  <button data-page="projects"><span class="ico">▣</span>Projects & Skills</button>
+  <button data-page="tasks"><span class="ico">✓</span>Tasks</button>
+  <button data-page="notes"><span class="ico">▤</span>Notes & Knowledge</button>
+  <button data-page="files"><span class="ico">▧</span>File Library</button>
+  <div class="navlabel">PERSONALIZE</div>
+  <button data-page="settings"><span class="ico">⚙</span>Settings & Themes</button>
+ </nav>
+ <div class="sidebottom"><div class="localtag">● PRIVATE LOCAL WORKSPACE</div><p>Mir Ahmad Elham<br>Version 3.0 · Free Edition</p></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="overline">YOUR DIGITAL WORLD · YOUR CONTROL</div><h1 class="pagetitle" id="pageTitle">Welcome back, Elham.</h1></div><div class="topactions"><span class="status">● Local data protected</span><button class="iconbtn" id="soundQuick" title="Sound on/off">♫</button><button class="iconbtn" id="themeQuick" title="Change theme">◐</button></div></header>
 
-<nav>
-<a href="#about" data-voice="About Me">About</a>
-<a href="#projects" data-voice="My Projects">Projects</a>
-<a href="#skills" data-voice="My Skills">Skills</a>
-<a href="#contact" data-voice="Contact Me">Contact</a>
-</nav>
-
-<header class="hero">
-<img class="photo" src="ff8cj.jpg" alt="Mir Ahmad Elham">
-<div class="kicker">WELCOME TO MY DIGITAL PROFILE</div>
-<h1>Mir Ahmad Elham</h1>
-<p class="welcome">Welcome to Mir Ahmad Elham Information</p>
-<p class="subtitle">Technology • Creativity • Vision<br>Programming, Web Development, Databases & Digital Technology</p>
-<div>
-<a class="btn goldbtn" href="#about" data-voice="Welcome to Mir Ahmad Elham Information">Explore My Profile</a>
-<a class="btn darkbtn" href="#contact" data-voice="Contact Mir Ahmad Elham">Contact Me</a>
-</div>
-</header>
-
-<section id="about" class="reveal">
-<div class="label">01 — PROFILE</div><h2>About <span class="gold">Me</span></h2>
-<div class="box"><p>I am <b class="gold">Mir Ahmad Elham</b>, focused on learning programming, web development, databases, networking, design and modern digital technologies. This digital profile presents my skills, projects and technology journey.</p></div>
+<section class="page active" id="page-home">
+ <div class="panel hero"><span class="chip">✦ ELHAM AI · LUXURY EDITION</span><h2>Think clearly. Create boldly. Build your future.</h2><p>Your personal digital headquarters — combining your professional portfolio with a private assistant workspace. Designed for mobile and desktop.</p><div class="actions"><button class="btn primary" data-go="assistant">Open AI Assistant ↗</button><button class="btn" data-go="profile">Explore my profile</button></div></div>
+ <div class="grid" style="margin-top:15px">
+  <div class="panel metric col4"><div class="micon">✧</div><div class="n" id="countChat">0</div><div class="caption">Saved chat messages</div></div>
+  <div class="panel metric col4"><div class="micon">✓</div><div class="n" id="countTasks">0</div><div class="caption">Active tasks</div></div>
+  <div class="panel metric col4"><div class="micon">▤</div><div class="n" id="countNotes">0</div><div class="caption">Saved notes</div></div>
+  <div class="panel col7"><div class="eyebrow">QUICK ACCESS</div><h2 style="margin-top:8px">Your workspace</h2><div class="quickgrid"><button class="quick" data-go="assistant"><b>✧</b><span>Ask Elham AI</span></button><button class="quick" data-go="tasks"><b>✓</b><span>Manage tasks</span></button><button class="quick" data-go="notes"><b>▤</b><span>Write a note</span></button></div></div>
+  <div class="panel col5"><div class="eyebrow">YOUR DIGITAL PROFILE</div><div class="row" style="margin-top:12px"><img src="assets/profile.jpg" alt="Mir Ahmad Elham" style="width:62px;height:62px;object-fit:cover;border-radius:50%;border:2px solid var(--accent)"><div><h3>Mir Ahmad Elham</h3><div class="tiny">Technology · Learning · Creativity</div></div></div><p class="muted" style="font-size:12px;margin-top:12px">Learn · Work · Build a Better Future</p><button class="btn mini" data-go="profile" style="margin-top:10px">View profile →</button></div>
+  <div class="panel col12"><div class="row" style="justify-content:space-between"><div><div class="eyebrow">PERSONALIZATION</div><h2 style="margin-top:6px">Make it yours</h2><p class="tiny">Change the accent color, interface sounds and voice behavior anytime.</p></div><button class="btn" data-go="settings">Open settings ⚙</button></div></div>
+ </div>
 </section>
 
-<section id="projects" class="reveal">
-<div class="label">02 — CREATIVE WORK</div><h2>My <span class="gold">Projects</span></h2>
-<div class="grid">
-<div class="card" data-voice="Personal Portfolio"><div class="icon">🌐</div><h3>Personal Portfolio</h3><p>Luxury responsive personal website with animation and voice interaction.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
-<div class="card" data-voice="School Management Database"><div class="icon">🏫</div><h3>School Management Database</h3><p>Students, teachers, classes, attendance, subjects, marks and fees management.</p><div class="tags"><span class="tag">MySQL</span><span class="tag">Database</span></div></div>
-<div class="card" data-voice="Python Projects"><div class="icon">🐍</div><h3>Python Projects</h3><p>Practical programming projects for learning and problem solving.</p><div class="tags"><span class="tag">Python</span><span class="tag">Termux</span></div></div>
-<div class="card" data-voice="Digital Technology"><div class="icon">🚀</div><h3>Digital Technology</h3><p>Web design, networking, AI tools and modern digital learning.</p><div class="tags"><span class="tag">Technology</span><span class="tag">Learning</span></div></div>
-</div>
+<section class="page" id="page-assistant">
+ <div class="panel chatpanel"><div class="chathead"><div><div class="eyebrow">ELHAM AI · PERSONAL ASSISTANT</div><h2 style="margin:4px 0">How can I help you today?</h2><div class="tiny">Free local mode · no AI model/API connected</div></div><div class="row"><button class="btn mini" id="readToggle">🔊 Voice replies: OFF</button><button class="btn mini danger" id="clearChat">Clear</button></div></div>
+ <div class="chatlog" id="chatlog"><div class="bubble assistant">Welcome to Elham AI. ✨ I am your local workspace assistant. I can help manage your tasks, notes, dates, and backups. A real AI model is not connected in this free edition, so I cannot yet answer every open-ended question like ChatGPT.</div></div>
+ <div class="composer"><button class="iconbtn" id="micBtn" title="Voice input">🎙</button><textarea id="chatInput" rows="1" placeholder="Message Elham AI..."></textarea><button class="btn primary" id="sendBtn">Send ↑</button></div>
+ <div class="tiny" style="margin-top:9px">Try: “help”, “add task: practice Linux”, “show my tasks”, or “backup”.</div></div>
 </section>
 
-<section id="skills" class="reveal">
-<div class="label">03 — EXPERTISE</div><h2>My <span class="gold">Skills</span></h2>
-<div class="skills">
-<div class="card skill" data-percent="75" data-voice="Python"><div class="icon">🐍</div><p>Python</p><div class="bar"><div class="fill"></div></div></div>
-<div class="card skill" data-percent="80" data-voice="HTML and CSS"><div class="icon">🌐</div><p>HTML & CSS</p><div class="bar"><div class="fill"></div></div></div>
-<div class="card skill" data-percent="60" data-voice="MySQL Database"><div class="icon">🗄️</div><p>MySQL</p><div class="bar"><div class="fill"></div></div></div>
-<div class="card skill" data-percent="60" data-voice="Networking"><div class="icon">🌍</div><p>Networking</p><div class="bar"><div class="fill"></div></div></div>
-<div class="card skill" data-percent="65" data-voice="Termux"><div class="icon">📱</div><p>Termux</p><div class="bar"><div class="fill"></div></div></div>
-<div class="card skill" data-percent="55" data-voice="JavaScript"><div class="icon">⚡</div><p>JavaScript</p><div class="bar"><div class="fill"></div></div></div>
-</div>
+<section class="page" id="page-profile">
+ <div class="panel"><div class="profilewrap"><img class="profilepic" src="assets/profile.jpg" alt="Mir Ahmad Elham"><div><div class="eyebrow">WELCOME TO MY DIGITAL PROFILE</div><h2 style="font-size:clamp(30px,5vw,47px);margin:9px 0;background:linear-gradient(90deg,#fff,var(--gold2),var(--accent));background-clip:text;color:transparent">Mir Ahmad Elham</h2><div class="chip">Dream · Plan · Achieve</div><p class="muted" style="margin-top:13px">Technology • Creativity • Vision<br>Programming, Web Development, Databases & Digital Technology</p><div class="row" style="margin-top:15px"><button class="btn primary" id="welcomeVoice">▶ Hear welcome</button><a class="btn" href="mailto:mirahmadelham261@gmail.com">✉ Contact</a></div></div></div></div>
+ <div class="grid" style="margin-top:15px"><div class="panel col12"><div class="eyebrow">01 — PROFILE</div><h2>About <span class="gold">Me</span></h2><p class="muted">I am Mir Ahmad Elham, focused on learning programming, web development, databases, networking, design and modern digital technologies. This digital profile presents my skills, projects and technology journey.</p></div>
+ <div class="panel col12"><div class="eyebrow">02 — MY JOURNEY</div><h2>Learn · Work · Build a Better Future</h2><p class="muted">A continuous journey in practical IT skills, digital tools, communication, and professional development.</p></div></div>
 </section>
 
-<section id="contact" class="reveal">
-<div class="label">04 — CONNECT</div><h2>Contact <span class="gold">Me</span></h2>
-<div class="contact">
-<a class="box" href="mailto:mirahmadelham261@gmail.com" data-voice="Email"><b>📧 Email</b><p>mirahmadelham261@gmail.com</p></a>
-<a class="box" href="#" data-voice="GitHub"><b>🐙 GitHub</b><p>Mir Ahmad Elham</p></a>
-<a class="box" href="#" data-voice="Facebook"><b>📘 Facebook</b><p>Mir Ahmad Elham</p></a>
-<a class="box" href="#" data-voice="Thank you for visiting"><b>✨ Digital Profile</b><p>Thank you for visiting</p></a>
-</div>
+<section class="page" id="page-projects">
+ <div class="panel"><div class="eyebrow">CREATIVE WORK</div><h2>Projects & <span class="gold">Skills</span></h2><p class="tiny">A snapshot of technology areas and learning projects from the original portfolio.</p><div class="projectgrid" style="margin-top:15px">
+ <div class="project"><div class="emoji">🌐</div><h3>Personal Portfolio</h3><p>Luxury responsive personal website with animation and voice interaction.</p><div class="chip">HTML · CSS · JavaScript</div></div>
+ <div class="project"><div class="emoji">🏫</div><h3>School Management Database</h3><p>Students, teachers, classes, attendance, subjects, marks and fees management.</p><div class="chip">MySQL · Database</div></div>
+ <div class="project"><div class="emoji">🐍</div><h3>Python Projects</h3><p>Practical programming projects for learning and problem solving.</p><div class="chip">Python · Termux</div></div>
+ <div class="project"><div class="emoji">🚀</div><h3>Digital Technology</h3><p>Web design, networking, AI tools and modern digital learning.</p><div class="chip">Technology · Learning</div></div></div></div>
+ <div class="panel" style="margin-top:15px"><div class="eyebrow">TECHNICAL EXPERTISE</div><h2>Skills overview</h2><div class="skillgrid">
+ <div class="skill"><b>🐍 Python</b><div class="track"><div class="fill" style="--w:75%"></div></div></div><div class="skill"><b>🌐 HTML & CSS</b><div class="track"><div class="fill" style="--w:80%"></div></div></div><div class="skill"><b>🗄️ MySQL</b><div class="track"><div class="fill" style="--w:60%"></div></div></div><div class="skill"><b>🌍 Networking</b><div class="track"><div class="fill" style="--w:60%"></div></div></div><div class="skill"><b>📱 Termux</b><div class="track"><div class="fill" style="--w:65%"></div></div></div><div class="skill"><b>⚡ JavaScript</b><div class="track"><div class="fill" style="--w:55%"></div></div></div></div><p class="tiny" style="margin-top:12px">Skill percentages are carried over from the original portfolio and are self-reported display values, not verified assessments.</p></div>
 </section>
 
-<footer>© 2026 <span class="gold">Mir Ahmad Elham</span> • Digital Profile</footer>
+<section class="page" id="page-tasks"><div class="panel"><div class="eyebrow">DAILY PRODUCTIVITY</div><h2>Task <span class="gold">Manager</span></h2><p class="tiny">Create, complete and remove your personal tasks.</p><div class="row" style="margin-top:15px"><input class="field" id="taskInput" placeholder="What needs to be done?" style="flex:1;min-width:170px"><button class="btn primary" id="addTask">Add task +</button></div><div id="taskList" style="margin-top:12px"></div></div></section>
 
+<section class="page" id="page-notes"><div class="panel"><div class="eyebrow">PERSONAL KNOWLEDGE BASE</div><h2>Notes & <span class="gold">Knowledge</span></h2><input class="field" id="noteTitle" placeholder="Note title" style="margin-top:13px"><textarea class="field" id="noteBody" rows="5" placeholder="Write your lesson, idea, Linux command or plan..." style="margin-top:9px"></textarea><div class="row" style="margin-top:10px"><button class="btn primary" id="saveNote">Save note</button><span class="tiny">Stored locally in this browser.</span></div><div id="noteList" style="margin-top:14px"></div></div></section>
+
+<section class="page" id="page-files"><div class="panel"><div class="eyebrow">LOCAL DOCUMENT LIBRARY</div><h2>File <span class="gold">Library</span></h2><p class="tiny">Preview text documents locally. Files are not uploaded to a server.</p><label class="filedrop" for="fileInput" style="display:block;cursor:pointer;margin-top:15px"><div style="font-size:30px">⇧</div><b>Select files</b><div class="tiny">TXT · MD · CSV · JSON · Maximum 1 MB per preview</div></label><input id="fileInput" type="file" class="hidden" multiple accept=".txt,.md,.csv,.json"><div id="fileList" style="margin-top:12px"></div></div></section>
+
+<section class="page" id="page-settings">
+ <div class="panel"><div class="eyebrow">PERSONALIZE YOUR EXPERIENCE</div><h2>Settings & <span class="gold">Themes</span></h2><p class="tiny">Select your preferred interface accent.</p><div class="themegrid" style="margin-top:14px">
+ <button class="themechoice" data-theme="gold"><span class="swatch" style="background:linear-gradient(90deg,#9d7025,#f6dfa0)"></span>Royal Gold</button>
+ <button class="themechoice" data-theme="blue"><span class="swatch" style="background:linear-gradient(90deg,#2463c4,#8ccaff)"></span>Ocean Blue</button>
+ <button class="themechoice" data-theme="emerald"><span class="swatch" style="background:linear-gradient(90deg,#167c63,#8ce4b7)"></span>Emerald</button>
+ <button class="themechoice" data-theme="violet"><span class="swatch" style="background:linear-gradient(90deg,#7044c7,#d0a8ff)"></span>Royal Violet</button>
+ <button class="themechoice" data-theme="rose"><span class="swatch" style="background:linear-gradient(90deg,#bd527c,#ffb3c9)"></span>Rose</button></div>
+ <div class="setting"><div><b>Interface sounds</b><div class="tiny">Soft sound on buttons and actions</div></div><input class="switch" type="checkbox" id="soundSwitch" checked></div>
+ <div class="setting"><div><b>Voice replies</b><div class="tiny">Read assistant replies aloud where supported</div></div><input class="switch" type="checkbox" id="voiceSwitch"></div>
+ <div class="setting"><div><b>Reduced motion</b><div class="tiny">Reduce decorative animations</div></div><input class="switch" type="checkbox" id="motionSwitch"></div>
+ <div class="setting"><div><b>Export your backup</b><div class="tiny">Download tasks, notes and chat history as JSON</div></div><button class="btn primary" id="exportBtn">Export</button></div>
+ <div class="setting"><div><b>Import a backup</b><div class="tiny">Restore a previous JSON backup</div></div><label class="btn" for="importFile">Choose file</label><input class="hidden" id="importFile" type="file" accept=".json,application/json"></div>
+ <div class="setting"><div><b>Clear local data</b><div class="tiny">Permanently erase this browser's saved workspace</div></div><button class="btn danger" id="clearAll">Clear data</button></div>
+ </div>
+ <div class="panel" style="margin-top:15px"><div class="eyebrow">IMPORTANT INFORMATION</div><h2>Free edition · honest limitations</h2><p class="muted" style="font-size:12px">This is a static GitHub Pages app. Chat currently uses basic local commands, not a connected large language model. A real AI model needs an AI service and a secure backend; never place a private API key in public GitHub files. Your tasks, notes and chat are stored in this browser only and do not automatically sync between devices. Export backups regularly. Microphone and speech features depend on browser support and permissions.</p></div>
+</section>
+<footer style="text-align:center;color:#6f7b8c;font-size:10px;padding:25px 5px">© 2026 Mir Ahmad Elham · ELHAM AI LUXURY EDITION · <span class="gold">Learn · Work · Build</span></footer>
+</main></div>
+
+<nav class="mobilebar" id="mobileNav">
+<button class="active" data-page="home"><b>⌂</b>Home</button><button data-page="assistant"><b>✧</b>AI</button><button data-page="profile"><b>◉</b>Profile</button><button data-page="tasks"><b>✓</b>Tasks</button><button data-page="settings"><b>⚙</b>More</button>
+</nav><div class="toast" id="toast"></div>
 <script>
-function speak(text){
- if(!("speechSynthesis" in window))return;
- speechSynthesis.cancel();
- const u=new SpeechSynthesisUtterance(text);
- u.lang="en-US";u.rate=.88;u.pitch=1.02;u.volume=1;
- speechSynthesis.speak(u);
-}
-document.addEventListener("click",e=>{
- const x=e.target.closest("[data-voice]");
- if(x)speak(x.dataset.voice);
-});
-const io=new IntersectionObserver(es=>es.forEach(e=>{
- if(e.isIntersecting){
-  e.target.classList.add("show");
-  e.target.querySelectorAll(".skill").forEach(s=>s.querySelector(".fill").style.width=s.dataset.percent+"%");
- }
-}),{threshold:.15});
-document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
-</script>
-</body>
-</html>
+const $=id=>document.getElementById(id),K={tasks:'elham3_tasks',notes:'elham3_notes',chat:'elham3_chat',settings:'elham3_settings'};
+const read=(k,d=[])=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},write=(k,v)=>{localStorage.setItem(k,JSON.stringify(v));stats()};
+const titles={home:'Welcome back, Elham.',assistant:'Elham AI Assistant',profile:'My Digital Profile',projects:'Projects & Skills',tasks:'Task Manager',notes:'Notes & Knowledge',files:'File Library',settings:'Settings & Themes'};
+function toast(s){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>t.style.display='none',2400)}
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===p));$('pageTitle').textContent=titles[p]||'Elham AI';if(p==='tasks')renderTasks();if(p==='notes')renderNotes();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+let settings=read(K.settings,{sound:true,voice:false,motion:false,theme:'gold'});let audioCtx;
+function sound(freq=620,duration=.055){if(!settings.sound)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.035,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration)}catch{}}
+document.addEventListener('click',e=>{if(e.target.closest('button'))sound()});
+const themes={gold:['223,189,112','#dfbd70'],blue:['94,164,245','#75b7ff'],emerald:['89,202,157','#79d8ad'],violet:['174,132,239','#b99aff'],rose:['235,133,170','#f09bb8']};
+function applySettings(){const t=themes[settings.theme]||themes.gold;document.documentElement.style.setProperty('--accent-rgb',t[0]);document.documentElement.style.setProperty('--accent',t[1]);$('soundSwitch').checked=settings.sound;$('voiceSwitch').checked=settings.voice;$('motionSwitch').checked=settings.motion;document.body.classList.toggle('reduced',settings.motion);if(settings.motion)document.documentElement.style.setProperty('scroll-behavior','auto');else document.documentElement.style.setProperty('scroll-behavior','smooth')}
+document.querySelectorAll('[data-theme]').forEach(b=>b.onclick=()=>{settings.theme=b.dataset.theme;write(K.settings,settings);applySettings();toast(b.textContent.trim()+' theme activated')});
+$('soundSwitch').onchange=e=>{settings.sound=e.target.checked;write(K.settings,settings);sound(800)};$('voiceSwitch').onchange=e=>{settings.voice=e.target.checked;write(K.settings,settings)};$('motionSwitch').onchange=e=>{settings.motion=e.target.checked;write(K.settings,settings);applySettings()};
+$('soundQuick').onclick=()=>{$('soundSwitch').checked=!$('soundSwitch').checked;$('soundSwitch').dispatchEvent(new Event('change'))};$('themeQuick').onclick=()=>go('settings');
+function stats(){$('countChat').textContent=read(K.chat).length;$('countTasks').textContent=read(K.tasks).filter(x=>!x.done).length;$('countNotes').textContent=read(K.notes).length}
+function renderTasks(){const l=$('taskList');l.innerHTML='';const a=read(K.tasks);if(!a.length){l.innerHTML='<p class="tiny" style="padding:15px 0">No tasks yet. Add your first task above.</p>';return}a.forEach(t=>{const r=document.createElement('div');r.className='taskrow'+(t.done?' done':'');const c=document.createElement('input');c.type='checkbox';c.checked=!!t.done;c.onchange=()=>{const x=read(K.tasks),v=x.find(z=>z.id===t.id);if(v)v.done=c.checked;write(K.tasks,x);renderTasks()};const s=document.createElement('span');s.textContent=t.text;const d=document.createElement('button');d.className='btn mini danger';d.textContent='Delete';d.onclick=()=>{write(K.tasks,read(K.tasks).filter(z=>z.id!==t.id));renderTasks()};r.append(c,s,d);l.append(r)})}
+function addTask(t){t=t.trim();if(!t)return;const a=read(K.tasks);a.unshift({id:Date.now()+Math.random(),text:t,done:false});write(K.tasks,a);renderTasks()}
+$('addTask').onclick=()=>{addTask($('taskInput').value);$('taskInput').value=''};$('taskInput').onkeydown=e=>{if(e.key==='Enter')$('addTask').click()};
+function renderNotes(){const l=$('noteList');l.innerHTML='';const a=read(K.notes);if(!a.length){l.innerHTML='<p class="tiny">No notes saved yet.</p>';return}a.forEach(n=>{const d=document.createElement('div');d.className='noteitem';const h=document.createElement('h3');h.textContent=n.title;const p=document.createElement('p');p.textContent=n.body;const b=document.createElement('button');b.className='btn mini danger';b.textContent='Delete';b.onclick=()=>{write(K.notes,read(K.notes).filter(x=>x.id!==n.id));renderNotes()};d.append(h,p,b);l.append(d)})}
+$('saveNote').onclick=()=>{const title=$('noteTitle').value.trim(),body=$('noteBody').value.trim();if(!title||!body){toast('Enter a title and note.');return}const a=read(K.notes);a.unshift({id:Date.now(),title,body});write(K.notes,a);$('noteTitle').value='';$('noteBody').value='';renderNotes();toast('Note saved locally.')};
+function bubble(t,r){const d=document.createElement('div');d.className='bubble '+r;d.textContent=t;$('chatlog').append(d);$('chatlog').scrollTop=$('chatlog').scrollHeight}
+function reply(q){const s=q.toLowerCase().trim();if(/^(hello|hi|salam|السلام علیکم|سلام)/.test(s))return 'Wa alaikum assalam! Welcome to Elham AI. How can I help you organize your work?';if(s==='help'||s.includes('what can you do'))return 'I can manage local tasks and notes, tell you the device date/time, count your saved items, and explain how to back up your workspace. This free edition does not have a connected AI model yet.';if(s.startsWith('add task:')){const t=q.slice(9).trim();if(t){addTask(t);return 'Task added to your local task manager: '+t}return 'Write the task after “add task:”.'}if(s.includes('show my tasks')||s==='tasks'){const a=read(K.tasks);return a.length?a.map((x,i)=>(i+1)+'. '+(x.done?'[Done] ':'[ ] ')+x.text).join('\\n'):'You have no saved tasks yet.'}if(s.includes('time'))return 'Your device time is '+new Date().toLocaleString()+'.';if(s.includes('date'))return 'Your device date is '+new Date().toLocaleDateString()+'.';if(s.includes('note'))return 'You have '+read(K.notes).length+' saved notes. Open Notes & Knowledge to view them.';if(s.includes('backup'))return 'Open Settings & Themes, then choose Export to download a JSON backup.';return 'I received your message. In this free edition I can run basic local commands, but I cannot generate full AI answers without an AI model connection. Try “help” or “add task: practice English”.'}
+function send(){const i=$('chatInput'),q=i.value.trim();if(!q)return;bubble(q,'user');const h=read(K.chat);h.push({role:'user',text:q});write(K.chat,h);i.value='';const a=reply(q);setTimeout(()=>{bubble(a,'assistant');const z=read(K.chat);z.push({role:'assistant',text:a});write(K.chat,z);if(settings.voice&&'speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(a);u.lang='en-US';u.rate=.92;speechSynthesis.speak(u)}},180)}
+$('sendBtn').onclick=send;$('chatInput').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}};
+$('readToggle').onclick=()=>{settings.voice=!settings.voice;write(K.settings,settings);$('voiceSwitch').checked=settings.voice;$('readToggle').textContent='🔊 Voice replies: '+(settings.voice?'ON':'OFF')};
+$('clearChat').onclick=()=>{if(confirm('Clear the saved chat history?')){write(K.chat,[]);$('chatlog').innerHTML='<div class="bubble assistant">Chat history cleared. Welcome back.</div>'}};
+$('micBtn').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){toast('Voice input is not supported in this browser.');return}const r=new SR();r.lang='en-US';r.onresult=e=>$('chatInput').value=e.results[0][0].transcript;r.onerror=()=>toast('Microphone permission or voice recognition error.');r.start();toast('Listening — allow microphone access.')};
+$('welcomeVoice').onclick=()=>{if(!('speechSynthesis'in window)){toast('Speech is not supported in this browser.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Welcome to Mir Ahmad Elham digital profile. Learn, work, and build a better future.');u.lang='en-US';u.rate=.88;speechSynthesis.speak(u)};
+$('fileInput').onchange=e=>{for(const f of [...e.target.files]){const box=document.createElement('div');box.className='noteitem';const h=document.createElement('b');h.textContent=f.name;const p=document.createElement('p');p.textContent=(f.size/1024).toFixed(1)+' KB';const b=document.createElement('button');b.className='btn mini';b.textContent='Preview';b.onclick=async()=>{if(f.size>1024*1024){toast('Preview limit is 1 MB.');return}const w=window.open('','_blank');if(w){const pre=w.document.createElement('pre');pre.textContent=(await f.text()).slice(0,30000);w.document.body.append(pre)}else toast('Allow pop-ups to preview.')};box.append(h,p,b);$('fileList').prepend(box)}e.target.value=''};
+$('exportBtn').onclick=()=>{const data={app:'Elham AI Luxury',version:3,exportedAt:new Date().toISOString(),tasks:read(K.tasks),notes:read(K.notes),chat:read(K.chat),settings};const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=u;a.download='elham-ai-backup.json';a.click();URL.revokeObjectURL(u);toast('Backup downloaded.')};
+$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.tasks)||!Array.isArray(d.notes)||!Array.isArray(d.chat))throw Error();write(K.tasks,d.tasks);write(K.notes,d.notes);write(K.chat,d.chat);if(d.settings){settings={...settings,...d.settings};write(K.settings,settings);applySettings()}renderTasks();renderNotes();toast('Backup restored.')}catch{toast('Invalid backup file.')}e.target.value=''};
+$('clearAll').onclick=()=>{if(confirm('Delete all saved Elham AI data from this browser? Export a backup first if needed.')){Object.values(K).forEach(k=>localStorage.removeItem(k));settings={sound:true,voice:false,motion:false,theme:'gold'};write(K.settings,settings);applySettings();stats();renderTasks();renderNotes();$('chatlog').innerHTML='<div class="bubble assistant">Local data cleared.</div>';toast('Local data cleared.')}};
+applySettings();stats();renderTasks();renderNotes();
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>
