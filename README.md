@@ -1,37 +1,41 @@
-# Elham AI Luxury Edition — Version 3.0
+# Elham AI 4.0 — Luxury AI Assistant
 
-This project merges the uploaded Mir Ahmad Elham portfolio with the Elham AI local-first workspace. The original portrait and banner image are preserved. The original image filename mismatch in the old HTML is fixed by using `assets/profile.jpg`.
+This project contains a GitHub Pages frontend and a Cloudflare Worker backend. The backend calls Cloudflare Workers AI through an `AI` binding. No model API key is placed in the public website.
 
-## Features
-- Luxury dark interface with gold accents, glass-style panels and subtle animations
-- Responsive desktop and mobile navigation
-- Original portfolio profile, projects and skills sections
-- Elham AI local assistant with basic commands (not a connected LLM)
-- Task manager and notes stored in browser localStorage
-- Local text-file preview
-- Five color themes: Royal Gold, Ocean Blue, Emerald, Royal Violet, Rose
-- Optional interface sound effects using browser audio
-- Optional text-to-speech and speech recognition where supported
-- JSON backup export/import
-- PWA manifest and offline service worker
+## 1. Update the GitHub Pages website
 
-## Publish on your existing GitHub Pages repository
-Repository: `mirahmadelham261-svg.github.io`
+Upload and replace the files in the root of your existing repository with the files in this package: `index.html`, `manifest.webmanifest`, `sw.js`, and the `assets` folder. Keep the repository public if you want GitHub Pages to serve it. The website remains a static frontend.
 
-1. Download and extract this ZIP on your device.
-2. Open your GitHub repository.
-3. Choose **Add file → Upload files**.
-4. Upload the contents of this folder to the repository root, replacing the old `index.html` and adding `manifest.webmanifest`, `sw.js`, and the `assets` folder.
-5. Commit the changes to the `main` branch.
-6. Wait for GitHub Pages to deploy. Your existing website URL should serve the new index page.
-7. On Android Chrome, open the site menu and choose **Add to Home screen** if available.
+## 2. Create the AI backend in Cloudflare (phone-friendly dashboard method)
 
-Do not delete the old repository before confirming the new site works. Keep a local copy of the old files as backup.
+1. Sign in to your Cloudflare account.
+2. Open **Workers & Pages** and choose **Create** → **Worker** (or **Create application** → **Start with Hello World**, depending on the dashboard layout).
+3. Name it `elham-ai-api` and deploy the starter Worker.
+4. Open the new Worker, choose **Edit code**, replace the starter code with the complete contents of `worker.js`, and save/deploy.
+5. Open **Settings** → **Bindings** → **Add binding** → **Workers AI**. Set the variable/binding name to exactly `AI`, select the Workers AI resource if asked, and save. If the dashboard asks to redeploy, do so.
+6. Open the Worker URL ending in `.workers.dev`. Add `/health` to the end. It should return JSON containing `"ok": true`.
 
-## Important limitations
-- GitHub Pages is static hosting. It does not run Python/FastAPI servers.
-- The assistant chat in this version uses basic local commands and is not a generative AI model.
-- A real AI connection requires a model provider and a secure backend. Never put a secret API key in public HTML, JavaScript, or GitHub.
-- Tasks, notes and chat are stored in each browser separately. They do not sync automatically between devices. Export and import a JSON backup to move data.
-- Sound and speech support depends on browser permissions and capabilities. Browsers may require a tap before audio can play.
-- This project does not include login, multi-user accounts, encrypted cloud sync or server-side file storage.
+## 3. Connect the website
+
+1. Open `https://mirahmadelham261-svg.github.io/`.
+2. Open **Settings** → **Connect Elham AI**.
+3. Paste the Worker URL, for example `https://elham-ai-api.YOUR-SUBDOMAIN.workers.dev` (use your actual URL). Do not include `/health` or `/api/chat`.
+4. Tap **Save & test**. The status should say Connected successfully.
+5. Open AI Assistant and send a test question.
+
+## 4. Optional CLI deployment
+
+If you use Wrangler on a computer, this folder includes `wrangler.jsonc` and `worker.js`. From this folder run `npx wrangler deploy`. The `AI` binding is already declared in the config.
+
+## Important limits and privacy
+
+- Workers AI currently includes a free daily allocation, not unlimited usage. Limits and model availability can change. Check Cloudflare's current pricing page before relying on it.
+- The Worker checks the website Origin and validates request sizes, but Origin checks alone are not strong authentication. Configure Cloudflare rate limiting for the Worker endpoint before sharing it widely.
+- Chat history, notes and tasks remain in the visitor's browser local storage. They do not sync between devices.
+- Do not enter passwords, financial details, government ID numbers, or other sensitive personal information.
+- Browser speech recognition and speech synthesis vary by device/browser.
+
+## Official documentation
+
+- Workers AI getting started: https://developers.cloudflare.com/workers-ai/get-started/workers-wrangler/
+- Workers AI pricing: https://developers.cloudflare.com/workers-ai/platform/pricing/
