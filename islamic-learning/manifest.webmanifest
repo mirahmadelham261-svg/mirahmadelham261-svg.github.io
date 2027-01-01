@@ -1,0 +1,16 @@
+{
+  "name": "ROYAL ISLAMIC LEARNING",
+  "short_name": "Royal Learning",
+  "description": "A multilingual Islamic learning application for children.",
+  "lang": "ps",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061a16",
+  "theme_color": "#061a16",
+  "icons": [
+    {"src":"assets/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"assets/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
