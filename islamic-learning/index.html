@@ -4,27 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
 <meta name="theme-color" content="#061a16">
-<meta name="application-name" content="ROYAL ISLAMIC LEARNING">
+<meta name="application-name" content="غوره تګلاره">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
-<meta name="description" content="Royal Islamic Learning — د ماشومانو لپاره اسلامي او ژبنیز تعلیمي اپلیکیشن">
+<meta name="description" content="غوره تګلاره — د افغان ماشوم شه تګلاره؛ د ماشومانو لپاره د اسلامي او ژبنیو زده‌کړو اپلېکېشن.">
 <meta name="color-scheme" content="dark light">
-<title>د افغان ماشوم ښه تګلاره | ROYAL LEARNING</title>
+<title>غوره تګلاره | د افغان ماشوم شه تګلاره</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/themes.css">
 <link rel="stylesheet" href="css/animations.css">
 <link rel="stylesheet" href="css/responsive.css">
+<style>
+/* Small-screen layout safeguards */
+.brand { gap: 10px; min-width: 0; }
+.brand-names { display: flex; flex-direction: column; gap: 4px; min-width: 0; line-height: 1.5; }
+.brand-names strong, .brand-names small { display: block; overflow-wrap: anywhere; }
+.times article { min-width: 0; }
+.times article small { display: block; line-height: 1.8; overflow-wrap: anywhere; }
+.team { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; align-items: start; }
+.member { min-width: 0; text-align: center; }
+.member img { display: block; max-width: 100%; object-fit: cover; }
+.member figcaption { display: block; line-height: 1.8; overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .brand-names strong { font-size: 15px; }
+  .brand-names small { font-size: 11px; }
+  .times { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .times article:last-child { grid-column: 1 / -1; }
+  .times article { padding: 10px; }
+  .times article small { font-size: 12px; }
+  .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .member:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 360px) {
+  .times { grid-template-columns: 1fr; }
+  .times article:last-child, .member:last-child { grid-column: auto; }
+}
+</style>
 </head>
 <body data-theme="emerald">
 <div class="gate" id="gate">
   <div class="gate-c">
     <span class="ico">🕌</span>
-    <b>د افغان ماشوم ښه تګلاره</b>
-    <small>ROYAL LEARNING</small>
+    <b>غوره تګلاره</b>
+    <small>د افغان ماشوم شه تګلاره</small>
   </div>
 </div>
 
@@ -33,7 +59,7 @@
   <aside class="sidebar" id="sb">
     <div class="brand">
       <div class="brand-logo">🕌</div>
-      <div><strong>د افغان ماشوم</strong><small>ROYAL LEARNING</small></div>
+      <div class="brand-names"><strong>غوره تګلاره</strong><small>د افغان ماشوم شه تګلاره</small></div>
       <button id="closeSb" style="margin-inline-start:auto;width:34px;height:34px;border-radius:9px;background:rgba(215,182,106,.1);border:1px solid var(--line);color:var(--gold)">×</button>
     </div>
     <div class="nav-cap">اصلي مېنیو</div>
@@ -43,7 +69,7 @@
       <button class="nav-btn" data-s="pray"><span class="ico">🕌</span><b>بشپړه لمونځ</b></button>
       <button class="nav-btn" data-s="surah"><span class="ico">📖</span><b>لس سورتونه</b></button>
       <button class="nav-btn" data-s="dua"><span class="ico">🤲</span><b>لس دعاګانې</b></button>
-      <button class="nav-btn" data-s="say"><span class="ico">💎</span><b>پنځوس غوره ویناوي</b></button>
+      <button class="nav-btn" data-s="say"><span class="ico">💎</span><b>پنځوس غوره ویناوې</b></button>
       <button class="nav-btn" data-s="save"><span class="ico">❤️</span><b>ثبت شوي</b></button>
       <button class="nav-btn" data-s="set"><span class="ico">✨</span><b>تنظیمات</b></button>
       <button class="nav-btn" data-s="about"><span class="ico">👑</span><b>زموږ په اړه</b></button>
@@ -53,7 +79,7 @@
 
   <div class="main">
     <header class="top">
-      <button class="menu-btn" id="openSb" aria-label="Open navigation">☰</button>
+      <button class="menu-btn" id="openSb" aria-label="د مېنیو پرانیستل">☰</button>
       <div class="crumb">اوس: <strong id="pn">عمومي کور</strong></div>
       <label class="lang-wrap"><span class="sr-only">Language</span><select id="language" aria-label="Language"><option value="ps">پښتو</option><option value="fa">دری</option><option value="en">English</option></select></label>
     </header>
@@ -71,7 +97,7 @@
         <div class="times">
           <article><b>سهار</b><strong>۴</strong><small>۲ سنت + ۲ فرض</small></article>
           <article><b>ماسپښین</b><strong>۱۰</strong><small>۴ سنت + ۴ فرض + ۲ سنت</small></article>
-          <article><b>مازدیګر</b><strong>۴</strong><small>۴ فرض؛ لومړي ۲ ډک، وروستي ۲ تش</small></article>
+          <article><b>مازدیګر</b><strong>۴</strong><small>۴ فرض؛ لومړي ۲ له فاتحې او سورت سره؛ وروستي ۲ یوازې له فاتحې سره</small></article>
           <article><b>ماښام</b><strong>۵</strong><small>۳ فرض + ۲ سنت</small></article>
           <article><b>ماخوستن</b><strong>۹</strong><small>۴ فرض + ۳ وتر واجب + ۲ سنت</small></article>
         </div>
@@ -79,7 +105,7 @@
     </section>
 
     <section class="page" id="alpha">
-      <div class="intro purple"><span class="eyebrow">ALPHABET</span><h1>د پښتو الفباء</h1><p>رنګينه توري + غږ.</p></div>
+      <div class="intro purple"><span class="eyebrow">ALPHABET</span><h1>د پښتو الفباء</h1><p>رنګین توري او غږیزه زده‌کړه.</p></div>
       <div class="card" id="alphaBox"></div>
     </section>
 
@@ -89,7 +115,7 @@
     </section>
 
     <section class="page" id="surah">
-      <div class="intro green"><span class="eyebrow">QURAN</span><h1>لس سورتونه</h1><p>رنګينه + ۵ قاري + آنلاین غږ.</p></div>
+      <div class="intro green"><span class="eyebrow">QURAN</span><h1>لس سورتونه</h1><p>د لسو سورتونو متن، پنځه قاریان او انلاین تلاوت.</p></div>
       <div class="card" id="surahBox"></div>
     </section>
 
@@ -99,26 +125,26 @@
     </section>
 
     <section class="page" id="say">
-      <div class="intro gold"><span class="eyebrow">WORDS OF WISDOM</span><h1>پنځوس غوره ویناوي</h1><p>د پوهې، ادب، زغم او نېک اخلاقو پنځوسې لارښوونې.</p></div>
+      <div class="intro gold"><span class="eyebrow">WORDS OF WISDOM</span><h1>پنځوس غوره ویناوې</h1><p>د پوهې، ادب، زغم او نېکو اخلاقو پنځوسې لارښوونې.</p></div>
       <div class="card" id="sayBox"></div>
     </section>
 
     <section class="page" id="save">
-      <div class="intro gold"><span class="eyebrow">SAVED COLLECTION</span><h1>ستاسو ثبت شوي معلومات</h1><p>ستاسو خوندي کړي مطالب دلته ښکاري.</p></div>
-      <div class="card" id="saveBox"><p class="fine">ستاسو ثبت شوي معلومات لا تر اوسه نشته. مننه!</p></div>
+      <div class="intro gold"><span class="eyebrow">SAVED COLLECTION</span><h1>ستاسو ثبت شوي معلومات</h1><p>هغه مطالب چې د خوښې په توګه یې ثبتوئ، دلته به ښکاره شي.</p></div>
+      <div class="card" id="saveBox"><p class="fine">تر اوسه مو کوم مطلب نه دی ثبت کړی.</p></div>
     </section>
 
     <section class="page" id="set">
-      <div class="intro blue"><span class="eyebrow">SETTINGS</span><h1>تنظیمات</h1><p>رنګ‌تیم او غږ.</p></div>
+      <div class="intro blue"><span class="eyebrow">SETTINGS</span><h1>تنظیمات</h1><p>د رنګونو بڼه، غږ او د حرکت تنظیم.</p></div>
       <div class="card">
-        <h2>شپږ شاهي رنګیزې بڼې</h2>
+        <h2>شپږ شاهي رنګینې بڼې</h2>
         <div class="theme-grid">
           <button type="button" class="theme-card active" data-t="emerald"><span class="swatch" style="background:linear-gradient(135deg,#062b24,#d7b45e)"></span><b>شاهي زمرد او سره زر</b></button>
           <button type="button" class="theme-card" data-t="sapphire"><span class="swatch" style="background:linear-gradient(135deg,#09284b,#c6a45c)"></span><b>سلطنتي لاجورد</b></button>
           <button type="button" class="theme-card" data-t="burgundy"><span class="swatch" style="background:linear-gradient(135deg,#4a1028,#d8a15d)"></span><b>یاقوتي عنابي</b></button>
           <button type="button" class="theme-card" data-t="obsidian"><span class="swatch" style="background:linear-gradient(135deg,#111318,#c9aa65)"></span><b>تور الماس او سره زر</b></button>
           <button type="button" class="theme-card" data-t="violet"><span class="swatch" style="background:linear-gradient(135deg,#24143f,#c5a4ed)"></span><b>امپراتوري بنفش</b></button>
-          <button type="button" class="theme-card" data-t="pearl"><span class="swatch" style="background:linear-gradient(135deg,#f7f0dd,#527b5d)"></span><b>سپین مرغلر او زمرد</b></button>
+          <button type="button" class="theme-card" data-t="pearl"><span class="swatch" style="background:linear-gradient(135deg,#f7f0dd,#527b5d)"></span><b>سپینه مرغلره او زمرد</b></button>
         </div>
         <div class="settings-list">
           <label><input type="checkbox" id="snd"> <span data-i18n="sound">نرم تعاملي غږونه</span></label>
@@ -126,17 +152,17 @@
           <label><input type="checkbox" id="reduced"> <span data-i18n="reduced">کم حرکت (Reduced Motion)</span></label>
         </div>
         <button class="btn install-btn" id="installApp" hidden>＋ نصب کړئ</button>
-        <p class="fine" id="installHint">د نصبولو اختیار به په ملاتړ لرونکي براوزر کې ښکاره شي.</p>
+        <p class="fine" id="installHint">د نصبولو تڼۍ په هغو براوزرونو کې ښکاري چې د اپلېکېشن نصب ملاتړ کوي.</p>
       </div>
     </section>
 
     <section class="page" id="about">
-      <div class="intro gold"><span class="eyebrow">ABOUT</span><h1>زموږ په اړه</h1><p>د پروژې زړه نازولي</p></div>
+      <div class="intro gold"><span class="eyebrow">ABOUT</span><h1>زموږ په اړه</h1><p>د پروژې د جوړولو او پرمختګ ټیم</p></div>
       <div class="card">
         <div class="team">
-          <figure class="member royal-frame"><div class="ring"><img src="assets/images/mirahmad.jpg" alt="میراحمد الهام" loading="lazy"></div><figcaption>میراحمد الهام</figcaption></figure>
-          <figure class="member glass-portrait"><div class="ring"><img src="assets/images/misbah.jpg" alt="مصباح الله منصور" loading="lazy"></div><figcaption>مصباح الله منصور</figcaption></figure>
-          <figure class="member arch-portrait"><div class="ring"><img src="assets/images/hakimullah.jpg" alt="حکیم الله منصور" loading="lazy"></div><figcaption>حکیم الله منصور</figcaption></figure>
+          <figure class="member royal-frame"><div class="ring"><img src="assets/images/mirahmad.jpg" alt="" loading="lazy"></div><figcaption>میراحمد الهام</figcaption></figure>
+          <figure class="member glass-portrait"><div class="ring"><img src="assets/images/misbah.jpg" alt="" loading="lazy"></div><figcaption>مصباح الله منصور</figcaption></figure>
+          <figure class="member arch-portrait"><div class="ring"><img src="assets/images/hakimullah.jpg" alt="" loading="lazy"></div><figcaption>حکیم الله منصور</figcaption></figure>
         </div>
         <p class="fine" style="text-align:center;margin-top:18px;color:var(--gold2);font-size:14px;line-height:1.9">دا پروژه د ماشومانو او نويو زده‌کوونکو لپاره د اسلامي زده‌کړو، پښتو الفباء، قرآني تلاوت، دعاګانو او نېکو اخلاقو د پېژندنې په موخه برابره شوې ده. د پروژې د جوړولو او پرمختګ په هڅاند ټیم کې میراحمد الهام، مصباح الله منصور او حکیم الله منصور شامل دي. زموږ موخه دا ده چې زده‌کړه په اسانه، منظم او ښکلي بڼه وړاندې کړو، څو علم، رڼا او نېک اخلاق د هر زده‌کوونکي د ژوند برخه شي.</p>
       </div>
@@ -146,7 +172,7 @@
 <div class="exit-backdrop" id="exitDialog" role="dialog" aria-modal="true" aria-labelledby="exitTitle" hidden>
   <div class="exit-card"><div class="exit-mark">✦</div><h2 id="exitTitle">له اپلیکیشن څخه وتل؟</h2><p id="exitText">ایا غواړئ د وتلو لارښوونې وګورئ؟</p><div class="exit-actions"><button class="btn secondary" id="stayBtn">نه، پاتې کېږم</button><button class="btn" id="quitBtn">هو، وتل</button></div><p class="fine" id="exitNote">براوزر ښايي اپلیکیشن په پروګرامي ډول بند نه کړي.</p></div>
 </div>
-<div class="photo-lightbox" id="photoLightbox" hidden role="dialog" aria-modal="true" aria-label="Photo preview"><button type="button" id="closePhoto" aria-label="Close photo">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div>
+<div class="photo-lightbox" id="photoLightbox" hidden role="dialog" aria-modal="true" aria-label="د انځور مخکتنه"><button type="button" id="closePhoto" aria-label="د انځور بندول">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div>
 <script src="js/data/translations.js"></script>
 <script src="js/app.js"></script>
 <script src="js/modules/settings.js"></script>
